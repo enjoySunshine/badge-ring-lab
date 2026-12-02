@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>徽章环 8 · 5 · 3</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #ffffff; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  svg { display: block; width: min(100vw, 1280px); height: auto; }
+</style>
+</head>
+<body>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1000" viewBox="0 0 1280 1000" role="img" aria-labelledby="title desc">
+  <title id="title">徽章环：8（深）、5（中）、3（浅）</title>
+  <desc id="desc">内半径 36、外半径 72、圆心 (0,0) 的圆环；三块实色按量到的角度涂满：8 为 0.0000 至 3.0416（深色），5 为 3.0416 至 5.0176（中色），3 为 5.0176 至 6.2832（浅色，闭合回 0）。三枚实心标记点位于半径 54 的环带正中，坐标分别为 (53.9325, -2.6989)、(-41.8937, 34.0722)、(-31.9358, -43.5443)，点旁标注坐标；圆心有小十字。</desc>
+
+  <rect width="1280" height="1000" fill="#ffffff"/>
+
+  <!-- 以下所有元素都在量测坐标中：1 单位 = 1 个角度/长度记录单位，经组变换映射到画布 -->
+  <g transform="translate(640 500) scale(4.6)">
+    <!-- 三块涂实色徽章：起止用上面量到的角度，缝已含在跨度内，按起止涂满 -->
+      <path id="badge-8" d="M0,-72A72,72,0,0,1,7.187,71.64L3.594,35.82A36,36,0,0,0,0,-36Z" fill="#1d3a5f"/>
+      <path id="badge-5" d="M7.187,71.64A72,72,0,0,1,-68.672,-21.636L-34.336,-10.818A36,36,0,0,0,3.594,35.82Z" fill="#3f73a6"/>
+      <path id="badge-3" d="M-68.672,-21.636A72,72,0,0,1,0,-72L0,-36A36,36,0,0,0,-34.336,-10.818Z" fill="#b8d3ea"/>
+
+    <!-- 内圆 r=36、外圆 r=72 -->
+    <circle id="inner-circle-r36" r="36" fill="none" stroke="#111827" stroke-width="0.4"/>
+    <circle id="outer-circle-r72" r="72" fill="none" stroke="#111827" stroke-width="0.4"/>
+
+    <!-- 圆心小十字，在 (0,0) -->
+    <g id="center-cross" stroke="#111827" stroke-width="0.5217" stroke-linecap="round">
+      <line x1="-2.6087" y1="0" x2="2.6087" y2="0"/>
+      <line x1="0" y1="-2.6087" x2="0" y2="2.6087"/>
+    </g>
+
+    <!-- 坐标引线（白色衬底保证压在实色块上也清楚） -->
+    <g id="leaders">
+      <polyline points="55.778,-2.7913 79.5652,-3.913 82.1739,-6.5217" fill="none" stroke="#ffffff" stroke-width="0.7826" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+      <polyline id="leader-8" points="55.778,-2.7913 79.5652,-3.913 82.1739,-6.5217" fill="none" stroke="#4b5563" stroke-width="0.2826" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="-43.3273,35.2381 -65.2174,53.0435 -73.913,59.1304" fill="none" stroke="#ffffff" stroke-width="0.7826" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+      <polyline id="leader-5" points="-43.3273,35.2381 -65.2174,53.0435 -73.913,59.1304" fill="none" stroke="#4b5563" stroke-width="0.2826" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="-33.0286,-45.0343 -48.4783,-66.087 -59.5652,-76.087" fill="none" stroke="#ffffff" stroke-width="0.7826" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+      <polyline id="leader-3" points="-33.0286,-45.0343 -48.4783,-66.087 -59.5652,-76.087" fill="none" stroke="#4b5563" stroke-width="0.2826" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- 三枚实心小点：坐标严格取量到的值（半径 54，环带正中） -->
+    <g id="markers">
+      <circle id="marker-8" cx="53.9325" cy="-2.6989" r="1.5217" fill="#111827" stroke="#ffffff" stroke-width="0.5217"/>
+      <circle id="marker-5" cx="-41.8937" cy="34.0722" r="1.5217" fill="#111827" stroke="#ffffff" stroke-width="0.5217"/>
+      <circle id="marker-3" cx="-31.9358" cy="-43.5443" r="1.5217" fill="#111827" stroke="#ffffff" stroke-width="0.5217"/>
+    </g>
+
+    <!-- 点旁坐标标注 -->
+    <g id="coordinate-labels" font-family="Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', sans-serif">
+      <text id="coord-8" x="82.1739" y="-6.5217" text-anchor="start" dominant-baseline="central" font-family="Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', sans-serif" font-size="4.1304" font-weight="500" fill="#1f2937">(53.9325, -2.6989)</text>
+      <text id="coord-5" x="-73.913" y="59.1304" text-anchor="end" dominant-baseline="central" font-family="Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', sans-serif" font-size="4.1304" font-weight="500" fill="#1f2937">(-41.8937, 34.0722)</text>
+      <text id="coord-3" x="-59.5652" y="-76.087" text-anchor="end" dominant-baseline="central" font-family="Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', sans-serif" font-size="4.1304" font-weight="500" fill="#1f2937">(-31.9358, -43.5443)</text>
+    </g>
+  </g>
+</svg>
+
+</body>
+</html>
